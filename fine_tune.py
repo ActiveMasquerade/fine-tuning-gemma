@@ -7,6 +7,9 @@ Original file is located at
     https://colab.research.google.com/drive/1SE1Rgd41tKSnQ6yvt-dPFJtPiV1NYn-H
 """
 
+# NOTE: the evaluation cells at the bottom of this notebook export are buggy (off-by-one logit
+# position and wrong answer token ids). Use evaluate.py for correct results.
+
 !pip install bitsandbytes
 
 from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig, Gemma3ForCausalLM
